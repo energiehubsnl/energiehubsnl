@@ -11,6 +11,7 @@ Op dit account gaan we delen wat ook voor anderen bruikbaar is: open code, data 
 ## Nu te vinden
 
 - [Stappenplan Energiehubs als Claude-skill](https://github.com/energiehubsnl/stappenplan-energiehubs): het hele [Stappenplan Energiehubs](https://energiehubs.nl/stappenplan) (versie 3.0) als skill voor Claude, met alle stappen, 187 checklist-items en de uitleg erbij. Je kunt Claude dan bijvoorbeeld vragen wat jullie volgende stap is.
+- [IT landschap voor energiehubs als Claude-skill](https://github.com/energiehubsnl/it-landschap-energiehubs): het hele [IT landschap](https://energiehubs.nl/digitaal/it-landschap) (versie 1.5) als skill voor Claude, met alle 92 activiteiten, de data-uitwisseling tussen groep en netbeheerder en de 42 IT-tools. Je kunt Claude dan bijvoorbeeld vragen welke gegevens jullie met de netbeheerder moeten delen.
 
 ## Binnenkort meer
 
@@ -35,4 +36,4 @@ Ministerie van Economische Zaken en Klimaat · Rijksdienst voor Ondernemend Nede
 
 ---
 
-*English: Kennisplatform Energiehubs is the Dutch knowledge platform on energy hubs. Our first public project is the Stappenplan (step-by-step plan) as a Claude skill; more open code and data will follow. [About us (EN)](https://energiehubs.nl/en-en/knowledge-platform-energyhubs)*
+*English: Kennisplatform Energiehubs is the Dutch knowledge platform on energy hubs. Our first public projects are Claude skills for the Stappenplan (step-by-step plan) and the IT landscape for energy hubs; more open code and data will follow. [About us (EN)](https://energiehubs.nl/en-en/knowledge-platform-energyhubs)*
