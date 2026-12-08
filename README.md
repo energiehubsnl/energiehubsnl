@@ -10,7 +10,7 @@ Op dit account gaan we delen wat ook voor anderen bruikbaar is: open code, data 
 
 ## Nu te vinden
 
-- [Stappenplan Energiehubs als Claude-skill](https://github.com/energiehubsnl/stappenplan-energiehubs): het hele [Stappenplan Energiehubs](https://energiehubs.nl/stappenplan) (versie 3.0) als skill voor Claude, met alle stappen, 187 checklist-items en de uitleg erbij. Je kunt Claude dan bijvoorbeeld vragen wat jullie volgende stap is.
+- [Stappenplan Energiehubs als Claude-skill](https://github.com/energiehubsnl/stappenplan-energiehubs): het hele [Stappenplan Energiehubs](https://energiehubs.nl/stappenplan) (versie 3.0) als skill voor Claude, met alle stappen, 187 checklist-items, de uitleg erbij en de oriëntatie-check: twee vragen over je situatie, en je weet waar je instapt, wat je zelf kunt doen en wanneer je gaat samenwerken. Je kunt Claude dan bijvoorbeeld vragen wat jullie volgende stap is.
 - [IT landschap voor energiehubs als Claude-skill](https://github.com/energiehubsnl/it-landschap-energiehubs): het hele [IT landschap](https://energiehubs.nl/digitaal/it-landschap) (versie 1.5) als skill voor Claude, met alle 92 activiteiten, de data-uitwisseling tussen groep en netbeheerder en de 42 IT-tools. Je kunt Claude dan bijvoorbeeld vragen welke gegevens jullie met de netbeheerder moeten delen.
 
 ## Binnenkort meer
